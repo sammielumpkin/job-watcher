@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-11-27T16:50:52Z",
+  "run_time": "2026-11-28T15:42:09Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 11,
-  "open": 4536,
-  "new_today": 17,
-  "removed_today": 38,
+  "days_with_success": 12,
+  "open": 4537,
+  "new_today": 9,
+  "removed_today": 12,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 765
+      "count": 771
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 161
+      "count": 162
     },
     {
       "name": "coinbase",
@@ -44,7 +44,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 299
+      "count": 298
     },
     {
       "name": "plaid",
@@ -59,7 +59,7 @@
     {
       "name": "mercury",
       "ok": true,
-      "count": 68
+      "count": 67
     },
     {
       "name": "block",
@@ -74,12 +74,12 @@
     {
       "name": "gusto",
       "ok": true,
-      "count": 86
+      "count": 85
     },
     {
       "name": "betterment",
       "ok": true,
-      "count": 23
+      "count": 22
     },
     {
       "name": "upstart",
@@ -89,7 +89,7 @@
     {
       "name": "adyen",
       "ok": true,
-      "count": 234
+      "count": 233
     },
     {
       "name": "billcom",
@@ -104,7 +104,7 @@
     {
       "name": "monzo",
       "ok": true,
-      "count": 58
+      "count": 55
     },
     {
       "name": "payoneer",
@@ -139,7 +139,7 @@
     {
       "name": "nubank",
       "ok": true,
-      "count": 106
+      "count": 108
     }
   ]
 }
