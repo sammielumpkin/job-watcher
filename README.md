@@ -80,15 +80,27 @@ exclude patterns (case-insensitive; only the title is looked at). Defined in `jo
 
 | File | What it does |
 |---|---|
+| `README.md` | This file: what the project does, sources, title rule, build command, file list and design choices |
+| `.gitignore` | Keeps probe results, PDFs and Python and pytest caches out of the repository |
+| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
+| `.github/workflows/daily.yml` | Daily run scheduled for 06:23 UTC (and manual trigger): pipeline, Issue, commit data |
+| `.github/workflows/tests.yml` | Runs pytest on pushes and pull requests |
 | `index.html` | Today page: time of the last run, status of every source, the four counts, new and removed postings of the latest run |
 | `browse.html` | Browse page: open postings, in-role/all switch, filters, title search, sort, apply links, starred shortlist |
 | `market.html` | Market page: six sections, each with a finding heading, a paragraph and a chart, all computed in the browser |
 | `assets/site.css` | Fonts and colors shared by the three pages |
 | `assets/site.js` | Shared navigation bar, CSV/data loading, chart helpers, service-worker registration |
-| `assets/today.js`, `assets/browse.js`, `assets/market.js` | Page logic for each page |
-| `manifest.webmanifest`, `sw.js`, `icons/` | Make the site installable; the service worker loads data from the network when online and from its cache when offline |
+| `assets/today.js` | Page logic for the Today page |
+| `assets/browse.js` | Page logic for the Browse page: filters, search, sort and the shortlist |
+| `assets/market.js` | Page logic for the Market page: computes the six numbers and draws the charts |
+| `manifest.webmanifest` | Web app manifest: name, colors, start page and icons, so the site can be installed |
+| `sw.js` | Service worker: loads from the network when online and from its cache when offline |
+| `icons/icon-192.png` | 192-pixel app icon, also the browser tab icon |
+| `icons/icon-512.png` | 512-pixel app icon |
+| `icons/icon-maskable-512.png` | 512-pixel maskable icon, with extra margin so devices can crop it to their icon shape |
+| `icons/apple-touch-icon.png` | 180-pixel icon for the iPhone and iPad home screen |
 | `tools/make_icons.py` | Writes the PNG icons in `icons/` |
-| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
+| `jobwatcher/__init__.py` | Marks `jobwatcher/` as a Python package |
 | `jobwatcher/run.py` | One daily run: fetch, build history, write status and run log |
 | `jobwatcher/fetch.py` | Calls each source, retries, saves compressed raw files, records success or failure |
 | `jobwatcher/convert.py` | Converts each system's JSON into the common columns |
@@ -100,12 +112,18 @@ exclude patterns (case-insensitive; only the title is looked at). Defined in `jo
 | `jobwatcher/issues.py` | Opens or updates today's Issue and closes earlier ones, using the `gh` CLI |
 | `jobwatcher/market.py` | Python check that computes the six Market numbers from `history.csv` |
 | `sources.json` | The 27 sources: name, system, slug, URL |
-| `probe.py`, `make_config.py`, `probe_results.json` | One-time tools that tested which employers have a readable board and wrote `sources.json` |
-| `tests/` | pytest suite: conversion for each system, title rule, first-seen / last-seen / removed logic, status, Issue text and planning, Market numbers |
-| `.github/workflows/daily.yml` | Daily run at 06:23 UTC (and manual trigger): pipeline, Issue, commit data |
-| `.github/workflows/tests.yml` | Runs pytest on every push |
+| `probe.py` | One-time tool that tested which employers have a readable job board |
+| `make_config.py` | One-time tool that wrote `sources.json` from the probe's results |
+| `tests/test_convert.py` | Tests the conversion of Greenhouse, Lever and Ashby JSON into the common columns |
+| `tests/test_fetch.py` | Tests that a failed source does not stop the run or write a file, and that a same-day rerun replaces files |
+| `tests/test_history.py` | Tests the first-seen, last-seen, removed, reopened and first-run logic, sorting and repeatable builds |
+| `tests/test_rule.py` | Tests which titles the title rule includes and excludes |
+| `tests/test_status.py` | Tests the counts in the status file |
+| `tests/test_issue.py` | Tests the Issue title and body: links, new and removed lists, failed sources, truncation |
+| `tests/test_issues_plan.py` | Tests which Issue is updated and which are closed |
+| `tests/test_market.py` | Tests the Market number definitions, including empty cases |
 | `requirements-dev.txt` | Test dependency (pytest) |
-| `data/raw/<date>/<source>.json.gz` | What each source returned, compressed |
+| `data/raw/<date>/<source>.json.gz` | What each source returned, compressed: one file per source per run day |
 | `data/history.csv` | One row per posting, built from the raw files |
 | `data/status.json` | Describes the latest run |
 | `data/run_log.json` | Per-day, per-source outcome of each run (see below) |

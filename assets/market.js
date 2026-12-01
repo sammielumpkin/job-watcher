@@ -114,8 +114,10 @@ function render(d) {
       : `Among ${pl(m.elig, "posting")} first seen at least seven days before the last run (first-run postings excluded), ${f(m.quick)} had a removed date seven days or less after the first-seen date.`,
     `share <b data-k="share_within_7">${pct === null ? "n/a" : pct + "%"}</b> &middot; <b data-k="share_n">${f(m.quick)}</b> of <b data-k="share_eligible">${f(m.elig)}</b>`,
     sh === null ? "" : `<div class="stack" role="img" aria-label="${pct}% removed within seven days">` +
-      `<div class="a" style="flex:${Math.max(m.quick, 0.0001)}">Removed within 7 days: ${f(m.quick)}</div>` +
-      `<div class="b" style="flex:${Math.max(m.elig - m.quick, 0.0001)}">Not removed within 7 days: ${f(m.elig - m.quick)}</div></div>`));
+      `<div class="a" style="flex:${Math.max(m.quick, 0.0001)}"></div>` +
+      `<div class="b" style="flex:${Math.max(m.elig - m.quick, 0.0001)}"></div></div>` +
+      `<ul class="legend"><li><span class="a"></span>Removed within 7 days: ${f(m.quick)}</li>` +
+      `<li><span class="b"></span>Not removed within 7 days: ${f(m.elig - m.quick)}</li></ul>`));
 
   // 6 Top locations
   const l0 = m.locs[0];
