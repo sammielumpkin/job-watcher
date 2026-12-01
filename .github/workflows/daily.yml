@@ -3,6 +3,7 @@ name: daily
 on:
   schedule:
     - cron: "23 6 * * *"   # 06:23 UTC every day (not on the hour)
+    - cron: "47 15 * * *"  # backup: 15:47 UTC every day (a same-day rerun replaces that day)
   workflow_dispatch:        # run by hand from the Actions tab
 
 # One run at a time, so a manual run and the schedule never commit over each other.
