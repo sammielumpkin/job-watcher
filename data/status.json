@@ -1,50 +1,50 @@
 {
-  "run_time": "2026-11-30T19:31:50Z",
+  "run_time": "2026-12-01T23:56:32Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 14,
-  "open": 4539,
-  "new_today": 56,
-  "removed_today": 57,
+  "days_with_success": 15,
+  "open": 4553,
+  "new_today": 136,
+  "removed_today": 133,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 763
+      "count": 764
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 162
+      "count": 178
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 256
+      "count": 259
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 59
+      "count": 61
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 217
+      "count": 214
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 77
+      "count": 78
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 266
+      "count": 273
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 299
+      "count": 285
     },
     {
       "name": "plaid",
@@ -54,82 +54,82 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 182
+      "count": 181
     },
     {
       "name": "mercury",
       "ok": true,
-      "count": 68
+      "count": 66
     },
     {
       "name": "block",
       "ok": true,
-      "count": 182
+      "count": 181
     },
     {
       "name": "carta",
       "ok": true,
-      "count": 82
+      "count": 79
     },
     {
       "name": "gusto",
       "ok": true,
-      "count": 83
+      "count": 81
     },
     {
       "name": "betterment",
       "ok": true,
-      "count": 22
+      "count": 21
     },
     {
       "name": "upstart",
       "ok": true,
-      "count": 71
+      "count": 73
     },
     {
       "name": "adyen",
       "ok": true,
-      "count": 236
+      "count": 240
     },
     {
       "name": "billcom",
       "ok": true,
-      "count": 38
+      "count": 43
     },
     {
       "name": "airwallex",
       "ok": true,
-      "count": 503
+      "count": 512
     },
     {
       "name": "monzo",
       "ok": true,
-      "count": 59
+      "count": 61
     },
     {
       "name": "payoneer",
       "ok": true,
-      "count": 99
+      "count": 97
     },
     {
       "name": "janestreet",
       "ok": true,
-      "count": 221
+      "count": 219
     },
     {
       "name": "point72",
       "ok": true,
-      "count": 201
+      "count": 203
     },
     {
       "name": "ripple",
       "ok": true,
-      "count": 106
+      "count": 102
     },
     {
       "name": "wealthfront",
       "ok": true,
-      "count": 19
+      "count": 18
     },
     {
       "name": "anchorage",
@@ -139,7 +139,7 @@
     {
       "name": "nubank",
       "ok": true,
-      "count": 107
+      "count": 103
     }
   ]
 }
