@@ -3492,7 +3492,7 @@
   ]
  },
  "2026-12-05": {
-  "run_time": "2026-12-05T15:48:18Z",
+  "run_time": "2026-12-05T22:28:08Z",
   "sources": [
    {
     "count": 750,
@@ -3502,7 +3502,7 @@
     "source": "stripe"
    },
    {
-    "count": 182,
+    "count": 179,
     "error": "",
     "name": "Robinhood",
     "ok": true,
@@ -3523,7 +3523,7 @@
     "source": "sofi"
    },
    {
-    "count": 225,
+    "count": 226,
     "error": "",
     "name": "Affirm",
     "ok": true,
@@ -3537,7 +3537,7 @@
     "source": "chime"
    },
    {
-    "count": 262,
+    "count": 260,
     "error": "",
     "name": "Brex",
     "ok": true,
