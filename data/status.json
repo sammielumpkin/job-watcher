@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-04T22:44:34Z",
+  "run_time": "2026-12-05T15:48:18Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 18,
-  "open": 4578,
-  "new_today": 140,
-  "removed_today": 132,
+  "days_with_success": 19,
+  "open": 4576,
+  "new_today": 6,
+  "removed_today": 8,
   "sources": [
     {
       "name": "stripe",
@@ -19,7 +19,7 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 260
+      "count": 259
     },
     {
       "name": "sofi",
@@ -29,12 +29,12 @@
     {
       "name": "affirm",
       "ok": true,
-      "count": 226
+      "count": 225
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 78
+      "count": 77
     },
     {
       "name": "brex",
@@ -44,7 +44,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 295
+      "count": 293
     },
     {
       "name": "plaid",
@@ -64,7 +64,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 179
+      "count": 178
     },
     {
       "name": "carta",
@@ -74,7 +74,7 @@
     {
       "name": "gusto",
       "ok": true,
-      "count": 83
+      "count": 84
     },
     {
       "name": "betterment",
@@ -99,7 +99,7 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 517
+      "count": 519
     },
     {
       "name": "monzo",
@@ -139,7 +139,7 @@
     {
       "name": "nubank",
       "ok": true,
-      "count": 98
+      "count": 99
     }
   ]
 }
