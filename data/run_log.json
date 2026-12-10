@@ -4462,38 +4462,38 @@
   ]
  },
  "2026-12-10": {
-  "run_time": "2026-12-10T05:56:38Z",
+  "run_time": "2026-12-10T23:11:54Z",
   "sources": [
    {
-    "count": 736,
+    "count": 727,
     "error": "",
     "name": "Stripe",
     "ok": true,
     "source": "stripe"
    },
    {
-    "count": 184,
+    "count": 187,
     "error": "",
     "name": "Robinhood",
     "ok": true,
     "source": "robinhood"
    },
    {
-    "count": 254,
+    "count": 252,
     "error": "",
     "name": "Coinbase",
     "ok": true,
     "source": "coinbase"
    },
    {
-    "count": 60,
+    "count": 58,
     "error": "",
     "name": "SoFi",
     "ok": true,
     "source": "sofi"
    },
    {
-    "count": 225,
+    "count": 220,
     "error": "",
     "name": "Affirm",
     "ok": true,
@@ -4507,28 +4507,28 @@
     "source": "chime"
    },
    {
-    "count": 271,
+    "count": 278,
     "error": "",
     "name": "Brex",
     "ok": true,
     "source": "brex"
    },
    {
-    "count": 275,
+    "count": 278,
     "error": "",
     "name": "Toast",
     "ok": true,
     "source": "toast"
    },
    {
-    "count": 139,
+    "count": 142,
     "error": "",
     "name": "Plaid",
     "ok": true,
     "source": "plaid"
    },
    {
-    "count": 188,
+    "count": 185,
     "error": "",
     "name": "Ramp",
     "ok": true,
@@ -4556,7 +4556,7 @@
     "source": "carta"
    },
    {
-    "count": 80,
+    "count": 84,
     "error": "",
     "name": "Gusto",
     "ok": true,
@@ -4570,7 +4570,7 @@
     "source": "betterment"
    },
    {
-    "count": 75,
+    "count": 73,
     "error": "",
     "name": "Upstart",
     "ok": true,
@@ -4591,7 +4591,7 @@
     "source": "billcom"
    },
    {
-    "count": 525,
+    "count": 527,
     "error": "",
     "name": "Airwallex",
     "ok": true,
@@ -4605,7 +4605,7 @@
     "source": "monzo"
    },
    {
-    "count": 94,
+    "count": 95,
     "error": "",
     "name": "Payoneer",
     "ok": true,
@@ -4619,7 +4619,7 @@
     "source": "janestreet"
    },
    {
-    "count": 200,
+    "count": 199,
     "error": "",
     "name": "Point72",
     "ok": true,
@@ -4640,14 +4640,14 @@
     "source": "wealthfront"
    },
    {
-    "count": 13,
+    "count": 10,
     "error": "",
     "name": "Anchorage",
     "ok": true,
     "source": "anchorage"
    },
    {
-    "count": 98,
+    "count": 97,
     "error": "",
     "name": "Nubank",
     "ok": true,
