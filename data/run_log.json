@@ -4850,10 +4850,10 @@
   ]
  },
  "2026-12-12": {
-  "run_time": "2026-12-12T07:51:16Z",
+  "run_time": "2026-12-12T22:30:38Z",
   "sources": [
    {
-    "count": 734,
+    "count": 732,
     "error": "",
     "name": "Stripe",
     "ok": true,
@@ -4867,7 +4867,7 @@
     "source": "robinhood"
    },
    {
-    "count": 243,
+    "count": 245,
     "error": "",
     "name": "Coinbase",
     "ok": true,
@@ -4986,14 +4986,14 @@
     "source": "airwallex"
    },
    {
-    "count": 66,
+    "count": 65,
     "error": "",
     "name": "Monzo",
     "ok": true,
     "source": "monzo"
    },
    {
-    "count": 94,
+    "count": 93,
     "error": "",
     "name": "Payoneer",
     "ok": true,

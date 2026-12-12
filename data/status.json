@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-12T07:51:16Z",
+  "run_time": "2026-12-12T22:30:38Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 26,
-  "open": 4496,
-  "new_today": 3,
-  "removed_today": 7,
+  "open": 4494,
+  "new_today": 5,
+  "removed_today": 11,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 734
+      "count": 732
     },
     {
       "name": "robinhood",
@@ -19,7 +19,7 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 243
+      "count": 245
     },
     {
       "name": "sofi",
@@ -104,12 +104,12 @@
     {
       "name": "monzo",
       "ok": true,
-      "count": 66
+      "count": 65
     },
     {
       "name": "payoneer",
       "ok": true,
-      "count": 94
+      "count": 93
     },
     {
       "name": "janestreet",
