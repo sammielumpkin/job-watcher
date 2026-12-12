@@ -1,25 +1,25 @@
 {
-  "run_time": "2026-12-11T23:46:41Z",
+  "run_time": "2026-12-12T07:51:16Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 25,
-  "open": 4500,
-  "new_today": 72,
-  "removed_today": 88,
+  "days_with_success": 26,
+  "open": 4496,
+  "new_today": 3,
+  "removed_today": 7,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 733
+      "count": 734
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 187
+      "count": 188
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 244
+      "count": 243
     },
     {
       "name": "sofi",
@@ -44,12 +44,12 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 270
+      "count": 268
     },
     {
       "name": "plaid",
       "ok": true,
-      "count": 141
+      "count": 139
     },
     {
       "name": "ramp",
@@ -89,12 +89,12 @@
     {
       "name": "adyen",
       "ok": true,
-      "count": 240
+      "count": 239
     },
     {
       "name": "billcom",
       "ok": true,
-      "count": 41
+      "count": 42
     },
     {
       "name": "airwallex",
@@ -139,7 +139,7 @@
     {
       "name": "nubank",
       "ok": true,
-      "count": 99
+      "count": 98
     }
   ]
 }
