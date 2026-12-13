@@ -5044,17 +5044,17 @@
   ]
  },
  "2026-12-13": {
-  "run_time": "2026-12-13T06:05:06Z",
+  "run_time": "2026-12-13T21:58:45Z",
   "sources": [
    {
-    "count": 732,
+    "count": 730,
     "error": "",
     "name": "Stripe",
     "ok": true,
     "source": "stripe"
    },
    {
-    "count": 188,
+    "count": 187,
     "error": "",
     "name": "Robinhood",
     "ok": true,
@@ -5089,7 +5089,7 @@
     "source": "chime"
    },
    {
-    "count": 285,
+    "count": 288,
     "error": "",
     "name": "Brex",
     "ok": true,
@@ -5124,7 +5124,7 @@
     "source": "mercury"
    },
    {
-    "count": 187,
+    "count": 186,
     "error": "",
     "name": "Block",
     "ok": true,
@@ -5138,7 +5138,7 @@
     "source": "carta"
    },
    {
-    "count": 85,
+    "count": 84,
     "error": "",
     "name": "Gusto",
     "ok": true,
