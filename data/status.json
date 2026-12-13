@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-12T22:30:38Z",
+  "run_time": "2026-12-13T06:05:06Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 26,
+  "days_with_success": 27,
   "open": 4494,
-  "new_today": 5,
-  "removed_today": 11,
+  "new_today": 0,
+  "removed_today": 0,
   "sources": [
     {
       "name": "stripe",
