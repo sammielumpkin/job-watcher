@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-13T21:58:45Z",
+  "run_time": "2026-12-14T05:54:20Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 27,
-  "open": 4492,
-  "new_today": 3,
-  "removed_today": 5,
+  "days_with_success": 28,
+  "open": 4482,
+  "new_today": 5,
+  "removed_today": 15,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 730
+      "count": 731
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 187
+      "count": 181
     },
     {
       "name": "coinbase",
@@ -34,7 +34,7 @@
     {
       "name": "chime",
       "ok": true,
-      "count": 74
+      "count": 75
     },
     {
       "name": "brex",
@@ -44,7 +44,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 268
+      "count": 267
     },
     {
       "name": "plaid",
@@ -89,7 +89,7 @@
     {
       "name": "adyen",
       "ok": true,
-      "count": 239
+      "count": 237
     },
     {
       "name": "billcom",
@@ -99,7 +99,7 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 526
+      "count": 524
     },
     {
       "name": "monzo",
@@ -109,7 +109,7 @@
     {
       "name": "payoneer",
       "ok": true,
-      "count": 93
+      "count": 92
     },
     {
       "name": "janestreet",
@@ -119,7 +119,7 @@
     {
       "name": "point72",
       "ok": true,
-      "count": 199
+      "count": 198
     },
     {
       "name": "ripple",
@@ -139,7 +139,7 @@
     {
       "name": "nubank",
       "ok": true,
-      "count": 98
+      "count": 99
     }
   ]
 }
