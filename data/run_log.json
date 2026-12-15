@@ -5432,17 +5432,17 @@
   ]
  },
  "2026-12-15": {
-  "run_time": "2026-12-15T02:17:29Z",
+  "run_time": "2026-12-15T12:12:59Z",
   "sources": [
    {
-    "count": 734,
+    "count": 736,
     "error": "",
     "name": "Stripe",
     "ok": true,
     "source": "stripe"
    },
    {
-    "count": 186,
+    "count": 187,
     "error": "",
     "name": "Robinhood",
     "ok": true,
@@ -5484,7 +5484,7 @@
     "source": "brex"
    },
    {
-    "count": 257,
+    "count": 253,
     "error": "",
     "name": "Toast",
     "ok": true,
@@ -5519,7 +5519,7 @@
     "source": "block"
    },
    {
-    "count": 63,
+    "count": 62,
     "error": "",
     "name": "Carta",
     "ok": true,
@@ -5547,7 +5547,7 @@
     "source": "upstart"
    },
    {
-    "count": 235,
+    "count": 236,
     "error": "",
     "name": "Adyen",
     "ok": true,
@@ -5568,7 +5568,7 @@
     "source": "airwallex"
    },
    {
-    "count": 61,
+    "count": 59,
     "error": "",
     "name": "Monzo",
     "ok": true,
@@ -5596,7 +5596,7 @@
     "source": "point72"
    },
    {
-    "count": 98,
+    "count": 99,
     "error": "",
     "name": "Ripple",
     "ok": true,
@@ -5617,7 +5617,7 @@
     "source": "anchorage"
    },
    {
-    "count": 94,
+    "count": 95,
     "error": "",
     "name": "Nubank",
     "ok": true,
