@@ -5626,17 +5626,17 @@
   ]
  },
  "2026-12-16": {
-  "run_time": "2026-12-16T07:28:30Z",
+  "run_time": "2026-12-16T17:26:06Z",
   "sources": [
    {
-    "count": 736,
+    "count": 739,
     "error": "",
     "name": "Stripe",
     "ok": true,
     "source": "stripe"
    },
    {
-    "count": 186,
+    "count": 184,
     "error": "",
     "name": "Robinhood",
     "ok": true,
@@ -5664,7 +5664,7 @@
     "source": "affirm"
    },
    {
-    "count": 76,
+    "count": 77,
     "error": "",
     "name": "Chime",
     "ok": true,
@@ -5678,7 +5678,7 @@
     "source": "brex"
    },
    {
-    "count": 305,
+    "count": 311,
     "error": "",
     "name": "Toast",
     "ok": true,
@@ -5692,7 +5692,7 @@
     "source": "plaid"
    },
    {
-    "count": 185,
+    "count": 183,
     "error": "",
     "name": "Ramp",
     "ok": true,
@@ -5706,7 +5706,7 @@
     "source": "mercury"
    },
    {
-    "count": 174,
+    "count": 173,
     "error": "",
     "name": "Block",
     "ok": true,
@@ -5734,7 +5734,7 @@
     "source": "betterment"
    },
    {
-    "count": 68,
+    "count": 67,
     "error": "",
     "name": "Upstart",
     "ok": true,
@@ -5748,7 +5748,7 @@
     "source": "adyen"
    },
    {
-    "count": 41,
+    "count": 42,
     "error": "",
     "name": "Bill.com",
     "ok": true,
@@ -5762,21 +5762,21 @@
     "source": "airwallex"
    },
    {
-    "count": 60,
+    "count": 63,
     "error": "",
     "name": "Monzo",
     "ok": true,
     "source": "monzo"
    },
    {
-    "count": 95,
+    "count": 94,
     "error": "",
     "name": "Payoneer",
     "ok": true,
     "source": "payoneer"
    },
    {
-    "count": 218,
+    "count": 216,
     "error": "",
     "name": "Jane Street",
     "ok": true,

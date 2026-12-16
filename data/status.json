@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-16T07:28:30Z",
+  "run_time": "2026-12-16T17:26:06Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 30,
-  "open": 4459,
-  "new_today": 109,
-  "removed_today": 96,
+  "open": 4464,
+  "new_today": 141,
+  "removed_today": 130,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 736
+      "count": 739
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 186
+      "count": 184
     },
     {
       "name": "coinbase",
@@ -34,7 +34,7 @@
     {
       "name": "chime",
       "ok": true,
-      "count": 76
+      "count": 77
     },
     {
       "name": "brex",
@@ -44,7 +44,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 305
+      "count": 311
     },
     {
       "name": "plaid",
@@ -54,7 +54,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 185
+      "count": 183
     },
     {
       "name": "mercury",
@@ -64,7 +64,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 174
+      "count": 173
     },
     {
       "name": "carta",
@@ -84,7 +84,7 @@
     {
       "name": "upstart",
       "ok": true,
-      "count": 68
+      "count": 67
     },
     {
       "name": "adyen",
@@ -94,7 +94,7 @@
     {
       "name": "billcom",
       "ok": true,
-      "count": 41
+      "count": 42
     },
     {
       "name": "airwallex",
@@ -104,17 +104,17 @@
     {
       "name": "monzo",
       "ok": true,
-      "count": 60
+      "count": 63
     },
     {
       "name": "payoneer",
       "ok": true,
-      "count": 95
+      "count": 94
     },
     {
       "name": "janestreet",
       "ok": true,
-      "count": 218
+      "count": 216
     },
     {
       "name": "point72",
