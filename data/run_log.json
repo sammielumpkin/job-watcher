@@ -5626,38 +5626,38 @@
   ]
  },
  "2026-12-16": {
-  "run_time": "2026-12-16T17:26:06Z",
+  "run_time": "2026-12-16T22:46:40Z",
   "sources": [
    {
-    "count": 739,
+    "count": 737,
     "error": "",
     "name": "Stripe",
     "ok": true,
     "source": "stripe"
    },
    {
-    "count": 184,
+    "count": 207,
     "error": "",
     "name": "Robinhood",
     "ok": true,
     "source": "robinhood"
    },
    {
-    "count": 225,
+    "count": 223,
     "error": "",
     "name": "Coinbase",
     "ok": true,
     "source": "coinbase"
    },
    {
-    "count": 61,
+    "count": 63,
     "error": "",
     "name": "SoFi",
     "ok": true,
     "source": "sofi"
    },
    {
-    "count": 220,
+    "count": 218,
     "error": "",
     "name": "Affirm",
     "ok": true,
@@ -5671,49 +5671,49 @@
     "source": "chime"
    },
    {
-    "count": 273,
+    "count": 272,
     "error": "",
     "name": "Brex",
     "ok": true,
     "source": "brex"
    },
    {
-    "count": 311,
+    "count": 308,
     "error": "",
     "name": "Toast",
     "ok": true,
     "source": "toast"
    },
    {
-    "count": 134,
+    "count": 133,
     "error": "",
     "name": "Plaid",
     "ok": true,
     "source": "plaid"
    },
    {
-    "count": 183,
+    "count": 185,
     "error": "",
     "name": "Ramp",
     "ok": true,
     "source": "ramp"
    },
    {
-    "count": 63,
+    "count": 64,
     "error": "",
     "name": "Mercury",
     "ok": true,
     "source": "mercury"
    },
    {
-    "count": 173,
+    "count": 174,
     "error": "",
     "name": "Block",
     "ok": true,
     "source": "block"
    },
    {
-    "count": 62,
+    "count": 63,
     "error": "",
     "name": "Carta",
     "ok": true,
@@ -5734,28 +5734,28 @@
     "source": "betterment"
    },
    {
-    "count": 67,
+    "count": 66,
     "error": "",
     "name": "Upstart",
     "ok": true,
     "source": "upstart"
    },
    {
-    "count": 230,
+    "count": 228,
     "error": "",
     "name": "Adyen",
     "ok": true,
     "source": "adyen"
    },
    {
-    "count": 42,
+    "count": 43,
     "error": "",
     "name": "Bill.com",
     "ok": true,
     "source": "billcom"
    },
    {
-    "count": 529,
+    "count": 530,
     "error": "",
     "name": "Airwallex",
     "ok": true,
@@ -5776,7 +5776,7 @@
     "source": "payoneer"
    },
    {
-    "count": 216,
+    "count": 217,
     "error": "",
     "name": "Jane Street",
     "ok": true,
@@ -5811,7 +5811,7 @@
     "source": "anchorage"
    },
    {
-    "count": 92,
+    "count": 91,
     "error": "",
     "name": "Nubank",
     "ok": true,
