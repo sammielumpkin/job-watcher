@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-16T02:29:17Z",
+  "run_time": "2026-12-16T07:28:30Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 30,
-  "open": 4458,
-  "new_today": 106,
-  "removed_today": 92,
+  "open": 4459,
+  "new_today": 109,
+  "removed_today": 96,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 735
+      "count": 736
     },
     {
       "name": "robinhood",
@@ -19,7 +19,7 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 226
+      "count": 225
     },
     {
       "name": "sofi",
@@ -44,7 +44,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 306
+      "count": 305
     },
     {
       "name": "plaid",
@@ -74,7 +74,7 @@
     {
       "name": "gusto",
       "ok": true,
-      "count": 87
+      "count": 89
     },
     {
       "name": "betterment",
@@ -99,7 +99,7 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 530
+      "count": 529
     },
     {
       "name": "monzo",
@@ -109,7 +109,7 @@
     {
       "name": "payoneer",
       "ok": true,
-      "count": 94
+      "count": 95
     },
     {
       "name": "janestreet",
