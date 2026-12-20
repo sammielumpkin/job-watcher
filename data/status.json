@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-20T12:40:48Z",
+  "run_time": "2026-12-20T19:35:14Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 34,
-  "open": 4447,
-  "new_today": 1,
-  "removed_today": 1,
+  "open": 4440,
+  "new_today": 2,
+  "removed_today": 9,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 741
+      "count": 740
     },
     {
       "name": "robinhood",
@@ -39,7 +39,7 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 283
+      "count": 278
     },
     {
       "name": "toast",
@@ -109,7 +109,7 @@
     {
       "name": "payoneer",
       "ok": true,
-      "count": 97
+      "count": 96
     },
     {
       "name": "janestreet",

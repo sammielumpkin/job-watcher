@@ -6402,10 +6402,10 @@
   ]
  },
  "2026-12-20": {
-  "run_time": "2026-12-20T12:40:48Z",
+  "run_time": "2026-12-20T19:35:14Z",
   "sources": [
    {
-    "count": 741,
+    "count": 740,
     "error": "",
     "name": "Stripe",
     "ok": true,
@@ -6447,7 +6447,7 @@
     "source": "chime"
    },
    {
-    "count": 283,
+    "count": 278,
     "error": "",
     "name": "Brex",
     "ok": true,
@@ -6545,7 +6545,7 @@
     "source": "monzo"
    },
    {
-    "count": 97,
+    "count": 96,
     "error": "",
     "name": "Payoneer",
     "ok": true,
