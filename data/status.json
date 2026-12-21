@@ -1,35 +1,35 @@
 {
-  "run_time": "2026-12-20T19:35:14Z",
+  "run_time": "2026-12-21T15:51:21Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 34,
-  "open": 4440,
-  "new_today": 2,
-  "removed_today": 9,
+  "days_with_success": 35,
+  "open": 4453,
+  "new_today": 34,
+  "removed_today": 32,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 740
+      "count": 736
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 215
+      "count": 214
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 221
+      "count": 222
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 67
+      "count": 68
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 218
+      "count": 217
     },
     {
       "name": "chime",
@@ -44,7 +44,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 306
+      "count": 313
     },
     {
       "name": "plaid",
@@ -59,22 +59,22 @@
     {
       "name": "mercury",
       "ok": true,
-      "count": 60
+      "count": 61
     },
     {
       "name": "block",
       "ok": true,
-      "count": 178
+      "count": 177
     },
     {
       "name": "carta",
       "ok": true,
-      "count": 62
+      "count": 61
     },
     {
       "name": "gusto",
       "ok": true,
-      "count": 82
+      "count": 83
     },
     {
       "name": "betterment",
@@ -89,7 +89,7 @@
     {
       "name": "adyen",
       "ok": true,
-      "count": 207
+      "count": 205
     },
     {
       "name": "billcom",
@@ -99,17 +99,17 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 521
+      "count": 522
     },
     {
       "name": "monzo",
       "ok": true,
-      "count": 58
+      "count": 64
     },
     {
       "name": "payoneer",
       "ok": true,
-      "count": 96
+      "count": 101
     },
     {
       "name": "janestreet",
@@ -119,7 +119,7 @@
     {
       "name": "point72",
       "ok": true,
-      "count": 200
+      "count": 199
     },
     {
       "name": "ripple",
@@ -139,7 +139,7 @@
     {
       "name": "nubank",
       "ok": true,
-      "count": 91
+      "count": 92
     }
   ]
 }
