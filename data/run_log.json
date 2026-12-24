@@ -7178,7 +7178,7 @@
   ]
  },
  "2026-12-24": {
-  "run_time": "2026-12-24T14:08:43Z",
+  "run_time": "2026-12-24T20:52:21Z",
   "sources": [
    {
     "count": 724,
@@ -7195,7 +7195,7 @@
     "source": "robinhood"
    },
    {
-    "count": 215,
+    "count": 214,
     "error": "",
     "name": "Coinbase",
     "ok": true,
@@ -7209,7 +7209,7 @@
     "source": "sofi"
    },
    {
-    "count": 203,
+    "count": 202,
     "error": "",
     "name": "Affirm",
     "ok": true,
@@ -7223,14 +7223,14 @@
     "source": "chime"
    },
    {
-    "count": 278,
+    "count": 283,
     "error": "",
     "name": "Brex",
     "ok": true,
     "source": "brex"
    },
    {
-    "count": 306,
+    "count": 307,
     "error": "",
     "name": "Toast",
     "ok": true,
@@ -7265,7 +7265,7 @@
     "source": "block"
    },
    {
-    "count": 61,
+    "count": 60,
     "error": "",
     "name": "Carta",
     "ok": true,
@@ -7279,7 +7279,7 @@
     "source": "gusto"
    },
    {
-    "count": 15,
+    "count": 14,
     "error": "",
     "name": "Betterment",
     "ok": true,
@@ -7307,7 +7307,7 @@
     "source": "billcom"
    },
    {
-    "count": 527,
+    "count": 526,
     "error": "",
     "name": "Airwallex",
     "ok": true,
@@ -7321,7 +7321,7 @@
     "source": "monzo"
    },
    {
-    "count": 106,
+    "count": 107,
     "error": "",
     "name": "Payoneer",
     "ok": true,
@@ -7335,7 +7335,7 @@
     "source": "janestreet"
    },
    {
-    "count": 197,
+    "count": 202,
     "error": "",
     "name": "Point72",
     "ok": true,
@@ -7363,7 +7363,7 @@
     "source": "anchorage"
    },
    {
-    "count": 91,
+    "count": 92,
     "error": "",
     "name": "Nubank",
     "ok": true,
