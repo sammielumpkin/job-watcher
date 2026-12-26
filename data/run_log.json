@@ -7566,7 +7566,7 @@
   ]
  },
  "2026-12-26": {
-  "run_time": "2026-12-26T13:29:43Z",
+  "run_time": "2026-12-26T19:42:27Z",
   "sources": [
    {
     "count": 721,
@@ -7618,7 +7618,7 @@
     "source": "brex"
    },
    {
-    "count": 306,
+    "count": 307,
     "error": "",
     "name": "Toast",
     "ok": true,
@@ -7702,7 +7702,7 @@
     "source": "airwallex"
    },
    {
-    "count": 63,
+    "count": 62,
     "error": "",
     "name": "Monzo",
     "ok": true,

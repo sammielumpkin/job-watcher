@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-26T13:29:43Z",
+  "run_time": "2026-12-26T19:42:27Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 40,
   "open": 4389,
@@ -44,7 +44,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 306
+      "count": 307
     },
     {
       "name": "plaid",
@@ -104,7 +104,7 @@
     {
       "name": "monzo",
       "ok": true,
-      "count": 63
+      "count": 62
     },
     {
       "name": "payoneer",
