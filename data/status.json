@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T19:42:27Z",
+  "run_time": "2026-12-27T13:42:28Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 40,
+  "days_with_success": 41,
   "open": 4389,
   "new_today": 0,
-  "removed_today": 4,
+  "removed_today": 2,
   "sources": [
     {
       "name": "stripe",
@@ -14,7 +14,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 218
     },
     {
       "name": "coinbase",
@@ -139,7 +139,7 @@
     {
       "name": "nubank",
       "ok": true,
-      "count": 91
+      "count": 90
     }
   ]
 }
