@@ -1,35 +1,35 @@
 {
-  "run_time": "2026-12-28T16:59:41Z",
+  "run_time": "2026-12-29T00:17:51Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 42,
-  "open": 4376,
-  "new_today": 5,
-  "removed_today": 25,
+  "days_with_success": 43,
+  "open": 4364,
+  "new_today": 12,
+  "removed_today": 26,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 721
+      "count": 720
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 214
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 214
+      "count": 213
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 71
+      "count": 75
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 198
+      "count": 197
     },
     {
       "name": "chime",
@@ -44,7 +44,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 303
+      "count": 297
     },
     {
       "name": "plaid",
@@ -64,7 +64,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 174
+      "count": 172
     },
     {
       "name": "carta",
@@ -74,7 +74,7 @@
     {
       "name": "gusto",
       "ok": true,
-      "count": 87
+      "count": 85
     },
     {
       "name": "betterment",
@@ -94,12 +94,12 @@
     {
       "name": "billcom",
       "ok": true,
-      "count": 41
+      "count": 39
     },
     {
       "name": "airwallex",
       "ok": true,
-      "count": 519
+      "count": 517
     },
     {
       "name": "monzo",
@@ -124,7 +124,7 @@
     {
       "name": "ripple",
       "ok": true,
-      "count": 97
+      "count": 101
     },
     {
       "name": "wealthfront",
