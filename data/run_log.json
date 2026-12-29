@@ -8148,10 +8148,10 @@
   ]
  },
  "2026-12-29": {
-  "run_time": "2026-12-29T00:17:51Z",
+  "run_time": "2026-12-29T15:15:28Z",
   "sources": [
    {
-    "count": 720,
+    "count": 719,
     "error": "",
     "name": "Stripe",
     "ok": true,
@@ -8165,7 +8165,7 @@
     "source": "robinhood"
    },
    {
-    "count": 213,
+    "count": 211,
     "error": "",
     "name": "Coinbase",
     "ok": true,
@@ -8200,7 +8200,7 @@
     "source": "brex"
    },
    {
-    "count": 297,
+    "count": 299,
     "error": "",
     "name": "Toast",
     "ok": true,
@@ -8263,7 +8263,7 @@
     "source": "upstart"
    },
    {
-    "count": 196,
+    "count": 192,
     "error": "",
     "name": "Adyen",
     "ok": true,
@@ -8277,21 +8277,21 @@
     "source": "billcom"
    },
    {
-    "count": 517,
+    "count": 519,
     "error": "",
     "name": "Airwallex",
     "ok": true,
     "source": "airwallex"
    },
    {
-    "count": 62,
+    "count": 61,
     "error": "",
     "name": "Monzo",
     "ok": true,
     "source": "monzo"
    },
    {
-    "count": 105,
+    "count": 104,
     "error": "",
     "name": "Payoneer",
     "ok": true,
@@ -8319,7 +8319,7 @@
     "source": "ripple"
    },
    {
-    "count": 12,
+    "count": 13,
     "error": "",
     "name": "Wealthfront",
     "ok": true,
