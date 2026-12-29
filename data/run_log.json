@@ -8148,17 +8148,17 @@
   ]
  },
  "2026-12-29": {
-  "run_time": "2026-12-29T15:15:28Z",
+  "run_time": "2026-12-29T21:55:14Z",
   "sources": [
    {
-    "count": 719,
+    "count": 720,
     "error": "",
     "name": "Stripe",
     "ok": true,
     "source": "stripe"
    },
    {
-    "count": 214,
+    "count": 217,
     "error": "",
     "name": "Robinhood",
     "ok": true,
@@ -8172,14 +8172,14 @@
     "source": "coinbase"
    },
    {
-    "count": 75,
+    "count": 77,
     "error": "",
     "name": "SoFi",
     "ok": true,
     "source": "sofi"
    },
    {
-    "count": 197,
+    "count": 199,
     "error": "",
     "name": "Affirm",
     "ok": true,
@@ -8200,14 +8200,14 @@
     "source": "brex"
    },
    {
-    "count": 299,
+    "count": 297,
     "error": "",
     "name": "Toast",
     "ok": true,
     "source": "toast"
    },
    {
-    "count": 126,
+    "count": 123,
     "error": "",
     "name": "Plaid",
     "ok": true,
@@ -8228,7 +8228,7 @@
     "source": "mercury"
    },
    {
-    "count": 172,
+    "count": 170,
     "error": "",
     "name": "Block",
     "ok": true,
@@ -8242,7 +8242,7 @@
     "source": "carta"
    },
    {
-    "count": 85,
+    "count": 86,
     "error": "",
     "name": "Gusto",
     "ok": true,
@@ -8263,7 +8263,7 @@
     "source": "upstart"
    },
    {
-    "count": 192,
+    "count": 191,
     "error": "",
     "name": "Adyen",
     "ok": true,
@@ -8277,14 +8277,14 @@
     "source": "billcom"
    },
    {
-    "count": 519,
+    "count": 520,
     "error": "",
     "name": "Airwallex",
     "ok": true,
     "source": "airwallex"
    },
    {
-    "count": 61,
+    "count": 60,
     "error": "",
     "name": "Monzo",
     "ok": true,
@@ -8305,7 +8305,7 @@
     "source": "janestreet"
    },
    {
-    "count": 202,
+    "count": 200,
     "error": "",
     "name": "Point72",
     "ok": true,
@@ -8333,7 +8333,7 @@
     "source": "anchorage"
    },
    {
-    "count": 91,
+    "count": 92,
     "error": "",
     "name": "Nubank",
     "ok": true,
