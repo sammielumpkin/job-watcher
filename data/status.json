@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-29T21:55:14Z",
+  "run_time": "2026-12-30T14:33:47Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 43,
-  "open": 4360,
-  "new_today": 29,
-  "removed_today": 51,
+  "days_with_success": 44,
+  "open": 4356,
+  "new_today": 5,
+  "removed_today": 11,
   "sources": [
     {
       "name": "stripe",
@@ -14,7 +14,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 219
     },
     {
       "name": "coinbase",
@@ -54,7 +54,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 178
+      "count": 176
     },
     {
       "name": "mercury",
@@ -89,7 +89,7 @@
     {
       "name": "adyen",
       "ok": true,
-      "count": 191
+      "count": 190
     },
     {
       "name": "billcom",
@@ -99,12 +99,12 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 520
+      "count": 518
     },
     {
       "name": "monzo",
       "ok": true,
-      "count": 60
+      "count": 59
     },
     {
       "name": "payoneer",
