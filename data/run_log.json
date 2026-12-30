@@ -8342,17 +8342,17 @@
   ]
  },
  "2026-12-30": {
-  "run_time": "2026-12-30T14:33:47Z",
+  "run_time": "2026-12-30T21:40:28Z",
   "sources": [
    {
-    "count": 720,
+    "count": 719,
     "error": "",
     "name": "Stripe",
     "ok": true,
     "source": "stripe"
    },
    {
-    "count": 219,
+    "count": 216,
     "error": "",
     "name": "Robinhood",
     "ok": true,
@@ -8366,14 +8366,14 @@
     "source": "coinbase"
    },
    {
-    "count": 77,
+    "count": 78,
     "error": "",
     "name": "SoFi",
     "ok": true,
     "source": "sofi"
    },
    {
-    "count": 199,
+    "count": 195,
     "error": "",
     "name": "Affirm",
     "ok": true,
@@ -8394,7 +8394,7 @@
     "source": "brex"
    },
    {
-    "count": 297,
+    "count": 289,
     "error": "",
     "name": "Toast",
     "ok": true,
@@ -8422,7 +8422,7 @@
     "source": "mercury"
    },
    {
-    "count": 170,
+    "count": 172,
     "error": "",
     "name": "Block",
     "ok": true,
@@ -8436,7 +8436,7 @@
     "source": "carta"
    },
    {
-    "count": 86,
+    "count": 85,
     "error": "",
     "name": "Gusto",
     "ok": true,
@@ -8478,7 +8478,7 @@
     "source": "airwallex"
    },
    {
-    "count": 59,
+    "count": 60,
     "error": "",
     "name": "Monzo",
     "ok": true,
