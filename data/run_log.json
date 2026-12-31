@@ -8536,7 +8536,7 @@
   ]
  },
  "2026-12-31": {
-  "run_time": "2026-12-31T14:45:09Z",
+  "run_time": "2026-12-31T21:32:08Z",
   "sources": [
    {
     "count": 717,
@@ -8546,7 +8546,7 @@
     "source": "stripe"
    },
    {
-    "count": 217,
+    "count": 214,
     "error": "",
     "name": "Robinhood",
     "ok": true,
@@ -8588,7 +8588,7 @@
     "source": "brex"
    },
    {
-    "count": 289,
+    "count": 283,
     "error": "",
     "name": "Toast",
     "ok": true,
@@ -8700,7 +8700,7 @@
     "source": "point72"
    },
    {
-    "count": 101,
+    "count": 100,
     "error": "",
     "name": "Ripple",
     "ok": true,
@@ -8721,7 +8721,7 @@
     "source": "anchorage"
    },
    {
-    "count": 92,
+    "count": 91,
     "error": "",
     "name": "Nubank",
     "ok": true,
