@@ -1,20 +1,20 @@
 {
-  "run_time": "2027-01-01T15:11:40Z",
+  "run_time": "2027-01-01T21:49:18Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 46,
-  "open": 4312,
+  "open": 4313,
   "new_today": 0,
-  "removed_today": 17,
+  "removed_today": 18,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 717
+      "count": 716
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 199
+      "count": 201
     },
     {
       "name": "coinbase",
