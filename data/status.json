@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-31T21:32:08Z",
+  "run_time": "2027-01-01T15:11:40Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 45,
-  "open": 4329,
-  "new_today": 6,
-  "removed_today": 22,
+  "days_with_success": 46,
+  "open": 4312,
+  "new_today": 0,
+  "removed_today": 17,
   "sources": [
     {
       "name": "stripe",
@@ -14,7 +14,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 214
+      "count": 199
     },
     {
       "name": "coinbase",
@@ -64,7 +64,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 173
+      "count": 172
     },
     {
       "name": "carta",
@@ -99,7 +99,7 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 517
+      "count": 516
     },
     {
       "name": "monzo",
